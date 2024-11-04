@@ -4,10 +4,10 @@
 
 ## Inhaltsverzeichnis
 1. [Was ist Studini?](#was-ist-studini)
-2. [Für wen ist Studini?]
-3. [Was kann Studini?]
-4. [Welche Beschränkungen hat Studini?]
-5. [Warum will ein Nutzer Studini nutzen?]
+2. [Für wen ist Studini?](#für-wen-ist-studini)
+3. [Was kann Studini?](#was-kann-studini)
+4. [Welche Beschränkungen hat Studini?](#welche-beschränkungen-hat-studini)
+5. [Warum will ein Nutzer Studini nutzen?](#warum-will-ein-nutz-studini-nutzen)
 ***
 
 1. [Dokumentation](#Dokumentation)
