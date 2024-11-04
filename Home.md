@@ -3,11 +3,11 @@
 ***
 
 ## Inhaltsverzeichnis
-1. [Was ist Studini?](#Was-ist-Studini?)
-2. [Für wen ist Studini?](#Für-wen-ist-Studini?)
-3. [Was kann Studini?](#Was-kann-Studini?)
-4. [Welche Beschränkungen hat Studini?](#Welche-Beschränkungen-hat-Studini?)
-5. [Warum will ein Nutzer Studini nutzen?](#Warum-will-ein-Nutzer-Studini-nutzen?)
+1. [Was ist Studini]
+2. [Für wen ist Studini?]
+3. [Was kann Studini?]
+4. [Welche Beschränkungen hat Studini?]
+5. [Warum will ein Nutzer Studini nutzen?]
 ***
 
 1. [Dokumentation](#Dokumentation)
@@ -16,6 +16,7 @@
 
 ### Was ist Studini?
 ***
+Studini ist ein Chatbot, der Studieninteressenten dabei unterstützen soll, den passenden Studiengang in München zu finden. Wir beschränken uns zunächst auf die Hochschule München, die Ludwig-Maximilians-Universität München und die Technische Universität München. Studieninteressenten können Fragen zu den Modulhandbüchern, Prüfungsordnungen und Bewerbungsfristen der jeweiligen Studiengängen stellen. So können sie zielgenau Informationen zu ihrem Wunschstudiengang finden.
 
 ### Für wen ist Studini?
 ***
