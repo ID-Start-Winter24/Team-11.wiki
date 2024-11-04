@@ -3,7 +3,7 @@
 ***
 
 ## Inhaltsverzeichnis
-1. [Was ist Studini?](#was-ist-studini-?)
+1. [Was ist Studini?](#was-ist-studini)
 2. [Für wen ist Studini?]
 3. [Was kann Studini?]
 4. [Welche Beschränkungen hat Studini?]
