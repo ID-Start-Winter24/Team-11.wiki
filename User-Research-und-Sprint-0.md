@@ -46,5 +46,5 @@ Betreutes Tool im Unterricht
 Einzel Nutzer
 
 ## Branding Language
-Bei der [Branding Language](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=617-7026&t=CwN7xzXRRZ5vDKW7-4) wollen wir Weg von typischen [Farben](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=1284-9444&t=CwN7xzXRRZ5vDKW7-4), die man aus Schulbüchern kennt und uns auf ein "cleanes" Design fokussieren. 
+Bei der [Branding Language](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=617-7026&t=CwN7xzXRRZ5vDKW7-4) wollen wir typische [Farben](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=1284-9444&t=CwN7xzXRRZ5vDKW7-4), die man aus Schulbüchern kennt, vermeiden und uns auf ein "cleanes" und modernes Design festlegen. 
 
