@@ -34,17 +34,17 @@ Studieninteressierte sollen den Chatbot auch einzeln nutzen können: Der Chatbot
 ***
 
 ## Charakter des Chatbots
-Die wichtigste Zielgruppe sind Schülerinnen und Schüler (16 bis 26). Studini soll Chatbot sein, der einerseits durch seine offene und extrovertierte Art Schülerinnen für ein Studium begeistert (Achtung: Schülerinnen sollen sich dennoch ernstgenommen fühlen), anderseits sachlich und knapp die wichtigsten Punkte (bspw. Termine & Module) auflistet. 
+Die wichtigste Zielgruppe sind Schülerinnen und Schüler (16 bis 26). Studini soll [Chatbot](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=947-8468&t=CwN7xzXRRZ5vDKW7-4) sein, der einerseits durch seine offene und extrovertierte Art Schülerinnen für ein Studium begeistert (Achtung: Schülerinnen sollen sich dennoch ernstgenommen fühlen), anderseits sachlich und knapp die wichtigsten Punkte (bspw. Termine & Module) auflistet. 
 
 ## Verhalten des Chatbots
 Siehe [Storyboard](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=1187-9761&t=CwN7xzXRRZ5vDKW7-4) 
 
-#### Szenario 1: 
+#### Szenario 1 
 Betreutes Tool im Unterricht
 
-#### Szenario 2: 
+#### Szenario 2
 Einzel Nutzer
 
 ## Branding Language
-
+Bei der [Branding Language](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=617-7026&t=CwN7xzXRRZ5vDKW7-4) wollen wir Weg von typischen [Farben](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=1284-9444&t=CwN7xzXRRZ5vDKW7-4), die man aus Schulbüchern kennt und uns auf ein "cleanes" Design fokussieren. 
 
