@@ -21,6 +21,13 @@ Studini ist ein Chatbot, der Studieninteressenten dabei unterstützen soll, den 
 ### Für wen ist Studini?
 ***
 Studini richtet sich vor allem an Studieninteressierte, kann aber auch von Lehrkräften im Unterricht (bspw. im P-Seminar) eingesetzt werden. 
+
+**Für Schüler/Schülerinnen**
+Die Verunsicherung der Abiturienten nach dem Abitur ist oft riesig, weil Ihnen so viele Wege offenstehen. Schülerinnen und Schüler müssen sich während der Qualifikationsphase der Oberstufe entscheiden, welchen Lebensweg sie nach dem Abitur einschlagen wollen. Ein Chatbot bietet die Möglichkeit, ein individuelles Angebot für jeden Schüler zu erstellen und auf die spezifischen Bedürfnisse einzugehen.
+
+**Für Lehrkräfte**
+Eine individuelle Studiengangsberatung ist im zeitlichen Rahmen der Unterrichtseinheiten häufig nicht möglich. Lehrkräfte können verschiedene Weg aufzeigen, aber nicht auf jeden einzelnen Schüler eingehen. Durch den betreuten Einsatz des Chatbots (bspw. innerhalb einer Unterrichtseinheit) können Lehrkräfte bei der Studiengangssuche unterstützen. So sind Schülerinnen besser auf die Studiengangssuche vorbereitet und Lehrkräfte werden entlastet. 
+
 Weiter könnte Studini auch von Jugendzentren und Studiengangsberatungen genutzt werden. Auch Eltern können sich informieren, welche Fächer, Prüfungen auf ihre Kinder zukommen und welche Fristen es zu beachten gilt. 
 
 ### Was kann Studini?
