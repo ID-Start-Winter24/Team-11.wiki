@@ -31,5 +31,20 @@ Schülerinnen und Schüler müssen sich während der Qualifikationsphase der Obe
 
 #### 2. Szenario 2: Chatbot für Einzelpersonen
 Studieninteressierte sollen den Chatbot auch einzeln nutzen können: Der Chatbot bietet eine Startpunkt der Studiensrecherche und zeigt auf, wie sich bspw. ein Informatikstudium an der Hochschule München von einem Studium an der LMU unterscheidet.
+***
+
+## Charakter des Chatbots
+Die wichtigste Zielgruppe sind Schülerinnen und Schüler (16 bis 26). Studini soll Chatbot sein, der einerseits durch seine offene und extrovertierte Art Schülerinnen für ein Studium begeistert (Achtung: Schülerinnen sollen sich dennoch ernstgenommen fühlen), anderseits sachlich und knapp die wichtigsten Punkte (bspw. Termine & Module) auflistet. 
+
+## Verhalten des Chatbots
+Siehe [Storyboard](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=1187-9761&t=CwN7xzXRRZ5vDKW7-4) 
+
+#### Szenario 1: 
+Betreutes Tool im Unterricht
+
+#### Szenario 2: 
+Einzel Nutzer
+
+## Branding Language
 
 
