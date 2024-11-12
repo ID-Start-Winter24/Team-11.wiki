@@ -13,11 +13,11 @@
 Studini ist ein Chatbot, der Studieninteressenten dabei unterstützen soll, den passenden Studiengang in München zu finden.
 
 ### Stakeholder Map und Übersicht über Interviewpartner:innen 
-Bei der Stakeholder-Analyse haben wir uns zunächst Gedanken gemacht, wer von einem Studiengangs-Checker profitieren könnte. Im Fokus standen dabei vor allem Studieninteressierte und Schülerinnen. Weiterführend auch Hochschulinitiativen, Schulen und Universitäten.
+Bei der [Stakeholder-Analyse](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=75-1089&t=CwN7xzXRRZ5vDKW7-4) haben wir uns zunächst Gedanken gemacht, wer von einem Studiengangs-Checker profitieren könnte. Im Fokus standen dabei vor allem Studieninteressierte und Schülerinnen. Weiterführend auch Hochschulinitiativen, Schulen und Universitäten.
 Im Interviewprozess haben wir dann vor allem Studierende, die ihre Studiegangswahl schon getroffen haben, gehört, aber auch eine Lehrkraft.
 
 ### Interviewleitfaden mit Fragesammlung
-Bei den Interviewfragen haben wir uns vor allem auf Probleme bei der Studiensgangswahl fokussiert. 
+Bei den [Interviewfragen](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=1651-10131&t=CwN7xzXRRZ5vDKW7-4) haben wir uns vor allem auf Probleme bei der Studiensgangswahl fokussiert. 
 
 ### Synthese
 * Websiten der Hochschulen häufig unübersichtlich 
