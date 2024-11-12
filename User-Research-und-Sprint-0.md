@@ -1,7 +1,7 @@
 # **User Research und Sprint 0**
 ***
 
-##Inhaltsverzeichnis 
+## Inhaltsverzeichnis 
 1. User Research
 2. Charakter des Chatbots
 3. Verhalten des Chatbots
