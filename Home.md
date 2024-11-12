@@ -18,6 +18,8 @@
 ***
 Studini ist ein Chatbot, der Studieninteressenten dabei unterstützen soll, den passenden Studiengang in München zu finden. Wir beschränken uns zunächst auf die Hochschule München, die Ludwig-Maximilians-Universität München und die Technische Universität München. Studieninteressenten können Fragen zu den Modulhandbüchern, Prüfungsordnungen und Bewerbungsfristen der jeweiligen Studiengängen stellen. So können sie zielgenau Informationen zu ihrem Wunschstudiengang finden.
 
+Kickoff Präsentation: [Kickoff_Präsentation.pdf](https://github.com/ID-Start-Winter24/Team-11/blob/main/assets/presentation/Themenpr%C3%A4sentation-Team_11.pdf)
+
 ### Für wen ist Studini?
 ***
 Studini richtet sich vor allem an Studieninteressierte, kann aber auch von Lehrkräften im Unterricht (bspw. im P-Seminar) eingesetzt werden. 
