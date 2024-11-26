@@ -10,7 +10,7 @@
 5. [Warum will ein Nutzer Studini nutzen?](#warum-will-ein-nutz-studini-nutzen)
 ***
 
-1. [Dokumentation](#Dokumentation)
+1. [Dokumentation](https://github.com/ID-Start-Winter24/Team-11/wiki/Dokumentation)
 2. [Meilensteine](#Meilensteine)
 ***
 
