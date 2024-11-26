@@ -17,6 +17,7 @@ FrontEnd:
 3. Navigiere nun mittels Konsole in das Projekt-Verzeichnis und erstelle eine react App mit `npx create-react-app mein-chatbot`
 
 ### Starten des Chatbots
+***
 - Starte das Backend in VS-Code `app.py`
 - Starte nun das FrontEnd
 - Navigiere hierfür in deinen mein-chatbot
@@ -30,7 +31,7 @@ FrontEnd:
 
 
 ### FAQs
-
+***
 VS-Code findet eine Datei nicht?
 - Stelle sicher, dass du den ordner `mein-chatbot` in VS-Code geöffnet hast.
 VS-Code kann meine Module nicht finden?
