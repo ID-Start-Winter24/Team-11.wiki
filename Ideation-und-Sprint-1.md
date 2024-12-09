@@ -68,4 +68,53 @@ Nachfolgendes Protokoll dokumentiert die wesentlichen Schritte und Entscheidunge
 
 ---
 
+### **CSS Änderungen - Dokumentation**
+
+Hier ist eine Übersicht der vorgenommenen Änderungen im CSS sowie die Gründe dafür:
+
+---
+
+#### **1. Einbindung von Schriftarten**
+Neue Schriftarten wie *Geist* und *Poppins* wurden hinzugefügt, um dem Design eine moderne und ansprechende Ästhetik zu verleihen. Unterschiedliche Schriftgewichte wurden definiert, um eine flexiblere Typografie zu ermöglichen.
+
+---
+
+#### **2. Verwendung von CSS-Variablen**
+Farben und Schriftarten wurden als Variablen zentral definiert. Das erleichtert spätere Änderungen und stellt sicher, dass das Design konsistent bleibt.
+
+---
+
+#### **3. Layout-Optimierungen**
+Die Hauptstruktur wurde durch flexibles Layout (`flexbox`) angepasst, um ein responsives Verhalten zu gewährleisten. Insbesondere die `body`- und `container`-Elemente wurden optimiert, um Inhalte sauber zu zentrieren.
+
+---
+
+#### **4. Anpassung des Eingabebereichs**
+Der Eingabebereich wurde durch runde Kanten, moderne Farben und eine klare Trennung von Eingabefeld und Button verbessert. Fokuszustände wurden angepasst, um störende Standardstile der Browser zu vermeiden.
+
+---
+
+#### **5. Design der Nachrichten**
+Die Nachrichten des Nutzers und des Bots wurden visuell klar unterschieden. Nutzer-Nachrichten haben eine blaue Hintergrundfarbe, während Bot-Nachrichten in Grau gehalten sind. Textumbrüche und Ausrichtung wurden für eine bessere Lesbarkeit hinzugefügt.
+
+---
+
+#### **6. Entfernung der Scrollbar**
+Die Scrollbar wurde in der Chat-Anzeige versteckt, um das Design minimalistischer zu gestalten. Das Scrollen bleibt jedoch weiterhin möglich.
+
+---
+
+#### **7. Modernisierung des Buttons**
+Der Senden-Button wurde in eine runde Form gebracht und visuell in das Design integriert, um ihn intuitiv und ansprechend zu gestalten.
+
+---
+
+#### **8. Optimierung der Fußzeile**
+Die Fußzeile wurde dezent gestaltet, um zusätzliche Informationen wie Copyright-Hinweise bereitzustellen, ohne den Fokus vom Hauptinhalt abzulenken.
+
+---
+
+### **Zusammenfassung**
+Die vorgenommenen Änderungen verbessern die Benutzerfreundlichkeit, sorgen für ein modernes Design und machen den Code pflegbarer und konsistenter.
+
 **Ende des Protokolls**
