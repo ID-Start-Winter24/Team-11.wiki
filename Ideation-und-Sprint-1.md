@@ -2,9 +2,8 @@ Nachfolgendes Protokoll dokumentiert die wesentlichen Schritte und Entscheidunge
 
 ---
 
-**Datum:** TT.MM.JJJJ  
-**Ort:** Lokale Entwicklungsumgebung  
-**Beteiligte:** Entwickler*in (Eigenleistung)
+**Datum:** 09.12.2024
+**Beteiligte:** Jonas Groh und Stefan Geier
 
 **Ziel:** Aufbau eines Chatbots, der Benutzereingaben über ein Web-Frontend entgegennimmt, mithilfe von OpenAI und LlamaIndex auf bereitgestellte Dokumente zugreift und entsprechende Antworten generiert.
 
@@ -20,14 +19,11 @@ Nachfolgendes Protokoll dokumentiert die wesentlichen Schritte und Entscheidunge
    - **Projektstruktur erstellt**: Anlegen eines `backend`-Verzeichnisses sowie eines Unterordners `data` für die Dokumente.  
    - **Virtuelle Umgebung eingerichtet**: `python -m venv venv` ausgeführt und aktiviert, um Paketabhängigkeiten separat zu verwalten.  
    - **Installation der benötigten Pakete**:
-     - `pip install flask flask-cors openai llama-index python-dotenv`  
-     - Optional: `pip install PyPDF2 python-docx` für erweiterte Dokumentformate.  
+     - `pip install flask flask-cors openai llama-index`  
    - **.env-Datei erstellt**: OpenAI API-Schlüssel als Umgebungsvariable `OPENAI_API_KEY` hinterlegt.
 
 3. **Implementierung `app.py`**  
-   - **Laden der Umgebungsvariablen** mit `python-dotenv` umgesetzt.  
    - **OpenAI API-Schlüssel gesetzt**: Über `os.getenv` aus der `.env` geladen.  
-   - **Dokumentenverzeichnis geprüft**: Falls `data` nicht existiert oder keine Dokumente vorliegen, Abbruch mit Fehlermeldung.  
    - **Index-Erstellung mit LlamaIndex**: Lade der Dokumente über `SimpleDirectoryReader`, Erstellung eines `GPTVectorStoreIndex` und Ableitung einer `query_engine`.  
    - **API-Endpunkt `/chat`** definiert (POST-Methode):  
      - Annahme von JSON mit Schlüssel `message`.  
@@ -51,7 +47,6 @@ Nachfolgendes Protokoll dokumentiert die wesentlichen Schritte und Entscheidunge
 6. **Test und Überprüfung**  
    - Eingabe von Testnachrichten im Browser-Frontend.  
    - Erhalt von Antworten aus dem Backend (OpenAI-basiert).  
-   - Fehleranalyse mittels Browser-Konsole und Terminal-Logs im Backend.  
    - Bestätigung, dass Antworten korrekt angezeigt werden.
 
 7. **Anpassen des KI-Verhaltens**  
