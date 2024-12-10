@@ -1,4 +1,5 @@
-# UX Konzept (Johann Söder)
+# UX Konzept 
+*(Johann Söder)
 ## [Tone of Voice](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=2956-16057&t=tzcK0T91yyEgZnzX-4 ) 
 Unser Chatbot soll in einer Weise kommunizieren, die freundlich, locker, professionell, auf Augenhöhe und jugendlich ist. Das bedeutet, dass der Chatbot:
 
