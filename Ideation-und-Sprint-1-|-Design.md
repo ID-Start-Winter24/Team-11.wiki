@@ -21,7 +21,7 @@ Wir haben variationsreiche Dialoge entwickelt, die sowohl zur Zielgruppe als auc
 Wir haben mithilfe von Microsoft Co-Pilot eine detaillierte Origin-Story für unseren Chatbot entwickelt. Diese Geschichte beschreibt die Entstehung und Entwicklung des Chatbots und verleiht ihm eine einzigartige Persönlichkeit und Hintergrundgeschichte. 
 
 ## [Feasability Check](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=2961-16022&t=tzcK0T91yyEgZnzX-4)
-Anhand des Storyboards haben wir mehrere Szenen entwickelt, wie ein möglicher Nutzer auf den Chatbot aufmerksam wird und er diesen nutzt.
+Anhand des Storyboards haben wir mehrere Szenen entwickelt, die darstellen, wie ein möglicher Nutzer auf den Chatbot aufmerksam wird und wie der Nutzer den Chatbot nutzt.
 
 ---
 
