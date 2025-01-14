@@ -23,7 +23,7 @@ Das neue Logo ist deutlich klarer und einfacher gestaltet. Dadurch wirkt es nich
 ## Background
 Auch in Bezug auf den Namen bzw. die Hintergrundgeschichte des Chatbots wurde von einigen TesterInnen angemerkt, dass die Fokussierung auf einen Zauberer und generell auf das Thema Fantasy von der Zielgruppe als zu kindlich empfunden werden könnte. Diese Art der Darstellung entspricht möglicherweise nicht den Erwartungen und Interessen der jungen Erwachsenen, die wir ansprechen wollen. 
 
-Mit der Möglichkeit, zwischen Studini und StudyFox zu wechseln, können wir den unterschiedlichen Interessen und Bedürfnissen unserer Nutzer besser gerecht werden. Durch die Bereitstellung von zwei verschiedenen Benutzeroberflächen können die Benutzer zwischen einer spielerischen Variante (Studini) und einer klareren und professionelleren Variante (StudyFox) wählen. Diese Flexibilität ermöglicht es uns, sowohl diejenigen anzusprechen, die eine spielerische und kreative Umgebung bevorzugen, als auch diejenigen, die eine nüchterne und fokussierte Benutzererfahrung suchen.
+Mit der Möglichkeit, zwischen Studini und StudyFox zu wechseln, können wir den unterschiedlichen Interessen und Bedürfnissen unserer Nutzer besser gerecht werden. Die User können zwischen einer spielerischen Variante (Studini) und einer klareren und professionelleren Variante (StudyFox) wählen. Diese Flexibilität ermöglicht es uns, sowohl diejenigen anzusprechen, die eine spielerische und kreative Umgebung bevorzugen, als auch diejenigen, die eine nüchterne und fokussierte Benutzererfahrung suchen.
 ***
 
 ## Farben
@@ -34,6 +34,9 @@ Die zweite Variante, StudyFox, spricht möglicherweise ältere SchülerInnen meh
 
 ## Charakter
 In der Testversion antwortete der Chatbot noch sehr geschwollen, wie ein Zauberer in einem Fantasy-Roman. Außerdem waren die Antworten oft sehr lang. Nach dem Usertesting und mit Blick auf unsere Zielgruppe haben wir uns entschieden, die Länge der Antworten zu reduzieren und das Antwortverhalten klarer und weniger gestelzt zu gestalten. Dadurch möchten wir sicherstellen, dass die Kommunikation für unsere NutzerInnen verständlicher und ansprechender ist.
+
+## Digitale Heimat
+Wir möchten den Chat gerne als festen Bestandteil der Studiengangsberatung an der Hochschule München integrieren. Durch die Einbindung des Chatbots in die Studienberatung der Hochschule München können wir uns gezielt auf die Studiengänge der Hochschule konzentrieren. Wir können den Schülerinnen und Schülern einen viel klareren Einblick in die Struktur und Inhalte von Studiengängen bieten. Wie ist das Studium aufgebaut? Welche Themen und Inhalte werden in den einzelnen Semestern behandelt? Welche Kurse sind Bestandteil des Studiums?
 
 
 
