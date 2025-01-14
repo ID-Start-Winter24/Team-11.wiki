@@ -23,7 +23,7 @@ Das neue Logo ist deutlich klarer und einfacher gestaltet. Dadurch wirkt es nich
 ## 2. Name & Background
 Auch in Bezug auf den Namen bzw. die Hintergrundgeschichte des Chatbots wurde von einigen TesterInnen angemerkt, dass die Fokussierung auf einen Zauberer und generell auf das Thema Fantasy von der Zielgruppe als zu kindlich empfunden werden könnte. Diese Art der Darstellung entspricht möglicherweise nicht den Erwartungen und Interessen der jungen Erwachsenen, die wir ansprechen wollen. 
 
-<a href="url"><img src="https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/Studini_Screenshot.png" align="left" height="240" width="240" ></a>
+<a href="url"><img src="https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/Studini_Screenshot.png" align="left" height="376" width="317" ></a>
 
 <a href="url"><img src="https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/StudyFox_Screenshot.png" align="right" height="240" width="240" ></a>
 
