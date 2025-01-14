@@ -1,4 +1,4 @@
-# **Sprint 2 | Design**
+# **Usability/Concept Testing**
 ***
 
 ## Inhaltsverzeichnis 
