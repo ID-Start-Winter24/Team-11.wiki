@@ -19,14 +19,15 @@
 ***
 
 ### Was ist der StudyBot?
-***
+
 StudyBot ist ein Chatbot, der Studieninteressenten dabei unterstützen soll, den passenden Studiengang an der Hochschule München finden. Studieninteressenten können Fragen zu den Modulhandbüchern, Prüfungsordnungen und Bewerbungsfristen der jeweiligen Studiengängen stellen. So können sie zielgenau Informationen zu ihrem Wunschstudiengang finden.
 
 Kickoff Präsentation: [Kickoff_Präsentation.pdf](https://github.com/ID-Start-Winter24/Team-11/blob/main/assets/presentation/Themenpr%C3%A4sentation-Team_11.pdf)
+***
 
 ### Für wen ist der StudyBot?
-***
 Der StudyBot richtet sich vor allem an Studieninteressierte, kann aber auch von Lehrkräften im Unterricht (bspw. im P-Seminar) eingesetzt werden. 
+***
 
 **Für Schüler/Schülerinnen**
 ***
