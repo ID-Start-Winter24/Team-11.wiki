@@ -30,28 +30,30 @@ Der StudyBot richtet sich vor allem an Studieninteressierte, kann aber auch von 
 ***
 
 **Für Schüler/Schülerinnen**
-***
+
 Die Verunsicherung der Abiturienten nach dem Abitur ist oft riesig, weil Ihnen so viele Wege offenstehen. Schülerinnen und Schüler müssen sich während der Qualifikationsphase der Oberstufe entscheiden, welchen Lebensweg sie nach dem Abitur einschlagen wollen. Ein Chatbot bietet die Möglichkeit, ein individuelles Angebot für jeden Schüler zu erstellen und auf die spezifischen Bedürfnisse einzugehen.
 
 **Für Lehrkräfte**
-***
+
 Eine individuelle Studiengangsberatung ist im zeitlichen Rahmen der Unterrichtseinheiten häufig nicht möglich. Lehrkräfte können verschiedene Weg aufzeigen, aber nicht auf jeden einzelnen Schüler eingehen. Durch den betreuten Einsatz des Chatbots (bspw. innerhalb einer Unterrichtseinheit) können Lehrkräfte bei der Studiengangssuche unterstützen. So sind Schülerinnen besser auf die Studiengangssuche vorbereitet und Lehrkräfte werden entlastet. 
 
 Weiter könnte der StudyBot auch von Jugendzentren und Studiengangsberatungen genutzt werden. Auch Eltern können sich informieren, welche Fächer, Prüfungen auf ihre Kinder zukommen und welche Fristen es zu beachten gilt. 
+***
 
 ### Was kann der StudyBot?
-***
+
 Der StudyBot greift auf alle Modulhandbücher, Prüfungsordnungen und Terminlisten der Hochschule München zu und kann so detaillierte Informationen zu allen Bachelor der Hochschulen bereitstellen. 
 
 * Unterstützung bei der Studiengangsrecherche
 * Informationen zu Studiengangsinhalten
 * Informationen zu Zulassungsbedingungen
 * Karriereperspektiven
+***
 
 ### Welche Beschränkungen hat der StudyBot?
-***
+
 * Der StudyBot ist kein "Studiengangs-Checker": Studieninteressierte müssen sich ihrer Stärken & Vorlieben bewusst sein.
 * Der StudyBot beschränkt sich auf die Hochschule München.
 * Der StudyBot bildet nur den Startpunkt der Studiengangsorientierung.
-
+***
 
