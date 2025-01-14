@@ -41,7 +41,7 @@ Weiter könnte der StudyBot auch von Jugendzentren und Studiengangsberatungen ge
 
 ### Was kann der StudyBot?
 
-Der StudyBot greift auf alle Modulhandbücher, Prüfungsordnungen und Terminlisten der Hochschule München zu und kann so detaillierte Informationen zu allen Bachelor der Hochschulen bereitstellen. 
+Der StudyBot greift auf alle Modulhandbücher, Prüfungsordnungen und Terminlisten der Hochschule München zu und kann so detaillierte Informationen zu allen Bachelorstudiengängen der Hochschulen bereitstellen. 
 
 * Unterstützung bei der Studiengangsrecherche
 * Informationen zu Studiengangsinhalten
