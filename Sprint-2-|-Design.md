@@ -15,7 +15,13 @@ Da unsere Zielgruppe hauptsächlich SchülerInnen der Oberstufe im Alter von 15 
 
 <a href="url"><img src="https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/public/StudyFox.svg" align="middle" height="240" width="240" ></a>
 
-*Logovariante "StudyFox"*
+*Logo-Variante "StudyFox"*
 
 Das neue Logo ist deutlich klarer und einfacher gestaltet. Dadurch wirkt es nicht zu kleinteilig oder überladen und hebt sich besser vom Hintergrund ab. Durch den symmetrischen Aufbau wirkt das Logo professioneller. Zudem wirkt das leuchtende Orange des Logos frischer als das bisherige Blau und erhöht den Wiedererkennungswert deutlich.
+***
+
+## 2. Name & Background
+Auch in Bezug auf den Namen bzw. die Hintergrundgeschichte des Chatbots wurde von einigen TesterInnen angemerkt, dass die Fokussierung auf einen Zauberer und generell auf das Thema Fantasy von der Zielgruppe als zu kindlich empfunden werden könnte. Diese Art der Darstellung entspricht möglicherweise nicht den Erwartungen und Interessen der jungen Erwachsenen, die wir ansprechen wollen. 
+
+
 
