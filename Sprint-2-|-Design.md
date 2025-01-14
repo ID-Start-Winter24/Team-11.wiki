@@ -50,6 +50,7 @@ Wir möchten den Chat gerne als festen Bestandteil der Studiengangsberatung an d
 ### Funktionsweise des Chatbots
 - Wunsch nach Beispielprompts
 - Wunsch nach einer Begrüßung (aktives Ansprechen des Chatbots)
+- Anpassungen des "Tone of Voice"
 
 ### UI des Chatbots
 - Farbanpassungen für Lesbarkeit 
