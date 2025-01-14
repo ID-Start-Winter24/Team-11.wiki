@@ -1,4 +1,4 @@
-# StudyBot
+![](https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/public/StudyFox.svg)# StudyBot
 >Finde dein Traumstudium!
 ***
 
