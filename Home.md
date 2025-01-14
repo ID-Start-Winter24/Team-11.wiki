@@ -15,7 +15,7 @@
 ***
 
 1. [Dokumentation](https://github.com/ID-Start-Winter24/Team-11/wiki/Dokumentation)
-2. [Meilensteine](#Meilensteine)
+2. [Meilensteine](https://github.com/ID-Start-Winter24/Team-11/wiki/Sprint-2)
 ***
 
 ### Was ist der StudyBot?
