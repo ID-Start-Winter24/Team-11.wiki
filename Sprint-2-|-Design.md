@@ -1,6 +1,6 @@
 # **Usability/Concept Testing & Weiterentwicklung**
 
-## Inhaltsverzeichnis 
+### Inhaltsverzeichnis 
 1. [Logo](#logo)
 2. [Background](#background)
 3. [Farben](#farben)
@@ -32,21 +32,26 @@ Die unterschiedlichen Benutzeroberflächen bieten auch einen Vorteil bei der Far
 Die zweite Variante, StudyFox, spricht möglicherweise ältere SchülerInnen mehr an, da sie durch ihre knalligeren und moderneren Farben frischer und ansprechender wirkt.
 ***
 
-### Charakter
+### [Charakter](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=3478-20790&t=jNCVqrnBGT9imVyK-4)
 In der Testversion antwortete der Chatbot noch sehr geschwollen, wie ein Zauberer in einem Fantasy-Roman. Außerdem waren die Antworten oft sehr lang. Nach dem Usertesting und mit Blick auf unsere Zielgruppe haben wir uns entschieden, die Länge der Antworten zu reduzieren und das Antwortverhalten klarer und weniger gestelzt zu gestalten. Dadurch möchten wir sicherstellen, dass die Kommunikation für unsere NutzerInnen verständlicher und ansprechender ist.
 ***
 
-### Digitale Heimat
+### [Digitale Heimat](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=4388-25288&t=jNCVqrnBGT9imVyK-4)
 Wir möchten den Chat gerne als festen Bestandteil der Studiengangsberatung an der Hochschule München integrieren. Durch die Einbindung des Chatbots in die Studienberatung der Hochschule München können wir uns gezielt auf die Studiengänge der Hochschule konzentrieren. Wir können den Schülerinnen und Schülern einen viel klareren Einblick in die Struktur und Inhalte von Studiengängen bieten. Wie ist das Studium aufgebaut? Welche Themen und Inhalte werden in den einzelnen Semestern behandelt? Welche Kurse sind Bestandteil des Studiums?
 ***
 
-## Usability/Concept Testing
+## [Usability/Concept Testing](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=4382-31597&t=jNCVqrnBGT9imVyK-4)
 
 1. Allen Testpersonen wurden zunächst die Fragen des Szenarios vorgelegt. Anschließend bearbeiteten sie diese selbstständig.
 2. Anschließend wurden die Testerinnen und Tester gezielt zu diesen Aufgaben befragt, um ein detailliertes Feedback zu erhalten.
 3. Anschließend wurde das Polaritätsprofil ausgefüllt. 
 4. Abschließend fand eine Abschlussdiskussion mit allen TesterInnen statt. 
 
+### Funktionsweise des Chatbots
+- Wunsch nach Beispielprompts
+- Wunsch nach einer Begrüßung (aktives Ansprechen des Chatbots)
 
+### UI des Chatbots
+- Farbanpassungen für Lesbarkeit 
 
 
