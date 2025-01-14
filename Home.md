@@ -20,7 +20,7 @@
 
 ### Was ist der StudyBot?
 ***
-StudyBot ist ein Chatbot, der Studieninteressenten dabei unterstützen soll, den passenden an der Hochschule München finden. Studieninteressenten können Fragen zu den Modulhandbüchern, Prüfungsordnungen und Bewerbungsfristen der jeweiligen Studiengängen stellen. So können sie zielgenau Informationen zu ihrem Wunschstudiengang finden.
+StudyBot ist ein Chatbot, der Studieninteressenten dabei unterstützen soll, den passenden Studiengang an der Hochschule München finden. Studieninteressenten können Fragen zu den Modulhandbüchern, Prüfungsordnungen und Bewerbungsfristen der jeweiligen Studiengängen stellen. So können sie zielgenau Informationen zu ihrem Wunschstudiengang finden.
 
 Kickoff Präsentation: [Kickoff_Präsentation.pdf](https://github.com/ID-Start-Winter24/Team-11/blob/main/assets/presentation/Themenpr%C3%A4sentation-Team_11.pdf)
 
@@ -40,7 +40,7 @@ Weiter könnte der StudyBot auch von Jugendzentren und Studiengangsberatungen ge
 
 ### Was kann der StudyBot?
 ***
-Der StudyBot greift auf alle Modulhandbücher, Prüfungsordnungen und Terminlisten der Hochschule München, der Ludwig-Maximilians-Universität München und der Technische Universität München zu und kann so detaillierte Informationen zu allen Bachelor- und Masterstudiengängen der jeweiligen Hochschulen bereitstellen. 
+Der StudyBot greift auf alle Modulhandbücher, Prüfungsordnungen und Terminlisten der Hochschule München zu und kann so detaillierte Informationen zu allen Bachelor der Hochschulen bereitstellen. 
 
 * Unterstützung bei der Studiengangsrecherche
 * Informationen zu Studiengangsinhalten
@@ -50,7 +50,7 @@ Der StudyBot greift auf alle Modulhandbücher, Prüfungsordnungen und Terminlist
 ### Welche Beschränkungen hat der StudyBot?
 ***
 * Der StudyBot ist kein "Studiengangs-Checker": Studieninteressierte müssen sich ihrer Stärken & Vorlieben bewusst sein.
-* Der StudyBot beschränkt sich zunächst erst auf den Großraum München.
+* Der StudyBot beschränkt sich auf die Hochschule München.
 * Der StudyBot bildet nur den Startpunkt der Studiengangsorientierung.
 
 
