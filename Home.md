@@ -1,6 +1,8 @@
-![](https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/public/StudyFox.svg)# StudyBot
+# StudyBot
 >Finde dein Traumstudium!
 ***
+
+![](https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/public/StudyFox.svg)
 
 ## Inhaltsverzeichnis
 1. [Was ist der StudyBot?](#was-ist-studini)
