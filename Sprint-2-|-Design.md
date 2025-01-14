@@ -20,7 +20,7 @@ Da unsere Zielgruppe hauptsächlich SchülerInnen der Oberstufe im Alter von 15 
 Das neue Logo ist deutlich klarer und einfacher gestaltet. Dadurch wirkt es nicht zu kleinteilig oder überladen und hebt sich besser vom Hintergrund ab. Durch den symmetrischen Aufbau wirkt das Logo professioneller. Zudem wirkt das leuchtende Orange des Logos frischer als das bisherige Blau und erhöht den Wiedererkennungswert deutlich.
 ***
 
-## Background
+## Name & Background
 Auch in Bezug auf den Namen bzw. die Hintergrundgeschichte des Chatbots wurde von einigen TesterInnen angemerkt, dass die Fokussierung auf einen Zauberer und generell auf das Thema Fantasy von der Zielgruppe als zu kindlich empfunden werden könnte. Diese Art der Darstellung entspricht möglicherweise nicht den Erwartungen und Interessen der jungen Erwachsenen, die wir ansprechen wollen. 
 
 Mit der Möglichkeit, zwischen Studini und StudyFox zu wechseln, können wir den unterschiedlichen Interessen und Bedürfnissen unserer Nutzer besser gerecht werden. Durch die Bereitstellung von zwei verschiedenen Benutzeroberflächen können die Benutzer zwischen einer spielerischen Variante (Studini) und einer klareren und professionelleren Variante (StudyFox) wählen. Diese Flexibilität ermöglicht es uns, sowohl diejenigen anzusprechen, die eine spielerische und kreative Umgebung bevorzugen, als auch diejenigen, die eine nüchterne und fokussierte Benutzererfahrung suchen.
