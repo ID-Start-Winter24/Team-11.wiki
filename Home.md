@@ -1,5 +1,4 @@
-# StudyBot
->Finde dein Traumstudium!
+# StudyBot – Finde dein Traumstudium!
 ***
 
 <a href="url"><img src="https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/public/StudyFox.svg" align="middle" height="240" width="240" ></a>
