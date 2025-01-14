@@ -7,11 +7,11 @@
 
 
 ## Inhaltsverzeichnis
-1. [Was ist der StudyBot?](#was-ist-studini)
-2. [Für wen ist der StudyBot?](#für-wen-ist-studini)
-3. [Was kann der StudyBot?](#was-kann-studini)
-4. [Welche Beschränkungen hat der StudyBot?](#welche-beschränkungen-hat-studini)
-5. [Warum will ein Nutzer den StudyBot nutzen?](#warum-will-ein-nutz-studini-nutzen)
+1. [Was ist der StudyBot?](#was-ist-studyBot)
+2. [Für wen ist der StudyBot?](#für-wen-ist-studyBot)
+3. [Was kann der StudyBot?](#was-kann-studyBot)
+4. [Welche Beschränkungen hat der StudyBot?](#welche-beschränkungen-hat-studyBot)
+5. [Warum will ein Nutzer den StudyBot nutzen?](#warum-will-ein-nutz-studyBot-nutzen)
 ***
 
 1. [Dokumentation](https://github.com/ID-Start-Winter24/Team-11/wiki/Dokumentation)
