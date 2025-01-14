@@ -47,7 +47,7 @@ Wir möchten den Chat gerne als festen Bestandteil der Studiengangsberatung an d
 3. Anschließend wurde das Polaritätsprofil ausgefüllt. 
 4. Abschließend fand eine Abschlussdiskussion mit allen TesterInnen statt. 
 
-### Funktionsweise des Chatbots
+### [Funktionsweise des Chatbots](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=4388-25136&t=jNCVqrnBGT9imVyK-4)
 - Wunsch nach Beispielprompts
 - Wunsch nach einer Begrüßung (aktives Ansprechen des Chatbots)
 - Anpassungen des "Tone of Voice"
