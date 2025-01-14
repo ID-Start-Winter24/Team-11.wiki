@@ -50,13 +50,12 @@ Dieses React-Frontend implementiert eine Benutzeroberfläche für den "StudyBot"
 2. **State-Variablen**:
    - `messages`: Liste der Nachrichten (Benutzer und Bot).
    - `input`: Text des Eingabefelds.
-   - `isDarkTheme`: Boolean zur Steuerung des Themes (dunkel/hell).
+   - `isDarkTheme`: Boolean zur Steuerung des Themes (Studini/Studyfox).
    - `suggestions`: Vorschläge für Benutzeraktionen.
    - `showStartPage`: Boolean zur Steuerung der Startseite.
 
 3. **Startseite**:
-   - Zeigt ein Video mit einer Begrüßungsnachricht und einem Startknopf.
-   - Das Video wird automatisch abgespielt, um die Benutzererfahrung zu verbessern.
+   - Zeigt eine Seite mit einer Begrüßungsnachricht und einem Startknopf.
 
 4. **Chat-Funktionalität**:
    - **Autoscrolling**: Das Chatfenster scrollt automatisch zum neuesten Beitrag.
@@ -67,8 +66,7 @@ Dieses React-Frontend implementiert eine Benutzeroberfläche für den "StudyBot"
    - **Fehlerbehandlung**: Zeigt Fehlermeldungen an, falls die Verbindung zum Backend fehlschlägt.
 
 5. **Theme-Umschaltung**:
-   - Ermöglicht die Auswahl zwischen einem dunklen und hellen Theme.
-   - Optische Anpassungen basieren auf der CSS-Klasse `dark-theme` oder `light-theme`.
+   - Ermöglicht die Auswahl zwischen einem Studini und eineme Studyfox Theme.
 
 6. **Backend-Kommunikation**:
    - `GET`-Anfrage für die Begrüßungsnachricht (`/`).
