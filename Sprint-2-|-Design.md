@@ -13,3 +13,7 @@ Im Rahmen des Usability-Testings stellte sich heraus, dass mehrere Tester das Lo
 
 Da unsere Zielgruppe hauptsächlich SchülerInnen der Oberstufe im Alter von 15 bis 20 Jahren sind, haben wir uns für ein zusätzliches Design entschieden. Mit dem neuen Design wollen wir den jungen Erwachsenen zeigen, dass wir mit ihnen auf Augenhöhe kommunizieren wollen.
 
+<a href="url"><img src="https://github.com/ID-Start-Winter24/Team-11/blob/main/mein-chatbot/public/StudyFox.svg" align="middle" height="240" width="240" ></a>
+
+Das neue Logo ist deutlich klarer und einfacher gestaltet. Dadurch wirkt es nicht zu kleinteilig oder überladen und hebt sich besser vom Hintergrund ab. Durch den symmetrischen Aufbau wirkt das Logo professioneller. Zudem wirkt das leuchtende Orange des Logos frischer als das bisherige Blau und erhöht den Wiedererkennungswert deutlich.
+
