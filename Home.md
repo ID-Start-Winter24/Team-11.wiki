@@ -7,7 +7,6 @@
 
 
 ## Inhaltsverzeichnis
-***
 1. [Was ist der StudyBot?](#was-ist-studini)
 2. [Für wen ist der StudyBot?](#für-wen-ist-studini)
 3. [Was kann der StudyBot?](#was-kann-studini)
