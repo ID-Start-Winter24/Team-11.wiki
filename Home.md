@@ -27,7 +27,6 @@ Kickoff Präsentation: [Kickoff_Präsentation.pdf](https://github.com/ID-Start-W
 
 ### Wer profitiert vom StudyBot?
 Der StudyBot richtet sich vor allem an Studieninteressierte, kann aber auch von Lehrkräften im Unterricht (bspw. im P-Seminar) eingesetzt werden. 
-***
 
 **Für Schüler/Schülerinnen**
 
