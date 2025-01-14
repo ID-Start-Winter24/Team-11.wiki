@@ -9,7 +9,7 @@
 
 ## Inhaltsverzeichnis
 1. [Was ist der StudyBot?](#was-ist-der-studyBot)
-2. [Für wen ist der StudyBot?](#für-wen-ist-der-studyBot)
+2. [Wer profitiert vom StudyBot?](#wer-profitiert-vom-studyBot?)
 3. [Was kann der StudyBot?](#was-kann-der-studyBot)
 4. [Welche Beschränkungen hat der StudyBot?](#welche-beschränkungen-hat-der-studyBot)
 ***
@@ -25,7 +25,7 @@ StudyBot ist ein Chatbot, der Studieninteressenten dabei unterstützen soll, den
 Kickoff Präsentation: [Kickoff_Präsentation.pdf](https://github.com/ID-Start-Winter24/Team-11/blob/main/assets/presentation/Themenpr%C3%A4sentation-Team_11.pdf)
 ***
 
-### Für wen ist der StudyBot?
+### Wer profitiert vom StudyBot??
 Der StudyBot richtet sich vor allem an Studieninteressierte, kann aber auch von Lehrkräften im Unterricht (bspw. im P-Seminar) eingesetzt werden. 
 ***
 
